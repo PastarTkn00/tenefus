@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Masa — Oyun Kulübü</title>
+<link rel="stylesheet" href="style.css?v=22">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <span class="brand-mark" aria-hidden="true"><span class="brand-orbit"></span><span class="brand-core">M</span><span class="brand-spark">✦</span></span>
+    <div>
+      <h1>Masa</h1>
+      <p>Teneffüs kısa, rekabet büyük! 🎉</p>
+    </div>
+  </div>
+  <div class="top-actions">
+    <button id="themeBtn" class="icon-btn" title="Koyu temayı aç" aria-label="Koyu temayı aç" aria-pressed="false">🌙</button>
+    <button id="soundBtn" class="icon-btn" title="Sesi aç / kapat" aria-label="Ses">🔊</button>
+    <span class="pill" id="lobbySummary">2 oyuncu</span>
+  </div>
+</header>
+
+<main id="hub">
+
+  <!-- ===== Oyuncu yapılandırma paneli ===== -->
+  <section class="panel lobby" id="lobby">
+    <div class="lobby-head">
+      <div>
+        <h2>Takımını kur ✨</h2>
+        <p>Arkadaşlarını ekle, botları seç ve teneffüs kapışmasını başlat.</p>
+      </div>
+      <div class="seg" id="playerCount" role="group" aria-label="Oyuncu sayısı">
+        <button data-n="1">1</button>
+        <button data-n="2" class="on">2</button>
+        <button data-n="3">3</button>
+        <button data-n="4">4</button>
+      </div>
+    </div>
+    <div class="slots" id="slots"></div>
+    <div class="lobby-foot">
+      <span class="hint">Pass &amp; Play: aynı ekranda sırayla oynanır · Botlar zorluk seviyesine göre davranır</span>
+    </div>
+  </section>
+
+  <!-- ===== Oyun kartları ===== -->
+  <section class="games" id="gamesGrid"></section>
+
+</main>
+
+<!-- ===== Oyun sahnesi ===== -->
+<div id="stage" class="stage" hidden>
+  <div class="stage-head">
+    <button id="backBtn" class="btn-back">← Oyunlara dön</button>
+    <h2 id="stageTitle">Oyun</h2>
+    <div id="stageMeta" class="stage-meta"></div>
+  </div>
+  <div id="stageBody" class="stage-body"></div>
+</div>
+
+<footer class="foot">Ders sırasında oynanmaz. Teneffüste oynanır. ✦</footer>
+
+<script src="js/platform.js?v=15"></script>
+<script src="js/theme.js?v=1"></script>
+<script src="js/games/risk.js?v=23"></script>
+<script src="js/games/classics.js?v=14"></script>
+</body>
+</html>
